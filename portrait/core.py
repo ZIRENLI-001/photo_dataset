@@ -1,8 +1,9 @@
 """Validation, quota allocation, deduplication, and rights separation."""
 
+import hashlib
 from collections import Counter
 from pathlib import Path
-import hashlib
+
 import cv2
 import numpy as np
 from PIL import Image, ImageOps
@@ -41,20 +42,20 @@ def inspect(path):
     with Image.open(path) as source:
         if source.width * source.height > 65_000_000:
             raise ValueError("oversize")
-        if source.format not in {"JPEG", "PNG", "WEBP"}:
+        if source.format not in {"JPEG", "MPO", "PNG", "WEBP"}:
             raise ValueError("unsupported format")
         image = ImageOps.exif_transpose(source).convert("RGB")
     gray = np.asarray(ImageOps.contain(image, (640, 640)).convert("L"))
     block = cv2.resize(gray, (32, 32), interpolation=cv2.INTER_AREA).astype("float32")
     low = cv2.dct(block)[:8, :8]
-    return image, dict(
-        width=image.width,
-        height=image.height,
-        sha256=digest(path),
-        phash=np.packbits(low > np.median(low)).tobytes().hex(),
-        sharpness=round(float(cv2.Laplacian(gray, cv2.CV_32F).var()), 1),
-        brightness=round(float(gray.mean()), 1),
-    )
+    return image, {
+        "width": image.width,
+        "height": image.height,
+        "sha256": digest(path),
+        "phash": np.packbits(low > np.median(low)).tobytes().hex(),
+        "sharpness": round(float(cv2.Laplacian(gray, cv2.CV_32F).var()), 1),
+        "brightness": round(float(gray.mean()), 1),
+    }
 
 
 def quality(row, min_side=1280):
@@ -80,11 +81,13 @@ def select(rows, total=200, min_side=1280):
     hashes = set()
     for row in rows:
         reason = quality(row, min_side)
+        if row.get("reviewed") is True and reason in {"blur", "exposure"}:
+            reason = ""  # A reviewer can retain intentionally dark or soft cases.
         label = row["primary"]
         if not reason:
             if label not in limits:
                 reason = "unknown_label"
-            elif row.get("flags") and not row.get("reviewed"):
+            elif row.get("flags") and row.get("reviewed") is not True:
                 reason = "review_required"
             elif row["sha256"] in hashes:
                 reason = "duplicate"

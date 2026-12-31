@@ -1,0 +1,133 @@
+{
+  "target": {
+    "手持物": 50,
+    "夜景弱光": 30,
+    "多人": 30,
+    "遮挡": 30,
+    "相似前背景": 16,
+    "复杂光照": 14,
+    "特殊姿态": 10,
+    "精细边缘": 10,
+    "动态": 10
+  },
+  "candidates": {
+    "手持物": 50,
+    "夜景弱光": 30,
+    "多人": 30,
+    "遮挡": 30,
+    "相似前背景": 16,
+    "复杂光照": 14,
+    "特殊姿态": 10,
+    "精细边缘": 10,
+    "动态": 10
+  },
+  "count": 200,
+  "portrait": 189,
+  "commercial_training_cleared": 0,
+  "redistributed_images": 0,
+  "formats": {
+    "MPO": 55,
+    "JPEG": 145
+  },
+  "unique_files": 200,
+  "authors": 32,
+  "official_originals": 200,
+  "license_counts": {
+    "CC BY-SA 4.0": 67,
+    "CC BY-SA 2.0": 20,
+    "CC BY 2.0": 100,
+    "CC0": 6,
+    "CC BY-SA 3.0": 3,
+    "CC BY 4.0": 4
+  },
+  "automatic": {
+    "n": 200,
+    "primary_correct": 102,
+    "primary_in_top3": 158,
+    "manual_review": 39
+  },
+  "matches_any_tag": 139,
+  "by_label": {
+    "手持物": {
+      "n": 50,
+      "primary_correct": 36,
+      "primary_in_top3": 48,
+      "manual_review": 12
+    },
+    "夜景弱光": {
+      "n": 30,
+      "primary_correct": 17,
+      "primary_in_top3": 24,
+      "manual_review": 3
+    },
+    "多人": {
+      "n": 30,
+      "primary_correct": 26,
+      "primary_in_top3": 27,
+      "manual_review": 8
+    },
+    "遮挡": {
+      "n": 30,
+      "primary_correct": 6,
+      "primary_in_top3": 20,
+      "manual_review": 6
+    },
+    "相似前背景": {
+      "n": 16,
+      "primary_correct": 0,
+      "primary_in_top3": 5,
+      "manual_review": 3
+    },
+    "复杂光照": {
+      "n": 14,
+      "primary_correct": 4,
+      "primary_in_top3": 6,
+      "manual_review": 4
+    },
+    "特殊姿态": {
+      "n": 10,
+      "primary_correct": 3,
+      "primary_in_top3": 10,
+      "manual_review": 2
+    },
+    "精细边缘": {
+      "n": 10,
+      "primary_correct": 5,
+      "primary_in_top3": 9,
+      "manual_review": 0
+    },
+    "动态": {
+      "n": 10,
+      "primary_correct": 5,
+      "primary_in_top3": 9,
+      "manual_review": 1
+    }
+  },
+  "two_largest_authors": {
+    "n": 145,
+    "primary_correct": 76,
+    "primary_in_top3": 115,
+    "manual_review": 25
+  },
+  "remaining_authors": {
+    "n": 55,
+    "primary_correct": 26,
+    "primary_in_top3": 43,
+    "manual_review": 14
+  },
+  "repeat_n": 20,
+  "repeat_identical": 20,
+  "resized_primary_unchanged": 16,
+  "reviewed_selected": 200,
+  "skipped": {},
+  "bytes": 1332603178,
+  "matched_source_sha1": 200,
+  "minimum_phash_distance": 14,
+  "source_sites": 1,
+  "credit_records": {
+    "self": 150,
+    "flickr": 24,
+    "other_sites": 12,
+    "other": 14
+  }
+}
