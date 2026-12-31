@@ -1,4 +1,4 @@
-# 人物分割 · 140 张数据预览
+# 人物分割 · 150 张数据预览
 
 [采集程序](https://github.com/ZIRENLI-001/photo_dataset/tree/main) · [逐图署名、原图地址及校验值](credits.csv)
 
@@ -6,7 +6,7 @@
 
 点击预览查看来源。按主标签分组，每张只计一次。
 
-## 手持物 · 35
+## 手持物 · 36
 
 <a href="https://commons.wikimedia.org/wiki/File:Beryl_talking_and_holding_Mentos_glass_jar_20230422b.jpg"><img src="images/001_wc135073522.jpg" alt="001 · Solomon203 · CC BY-SA 4.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Nvidia_promotional_model_holding_Lenovo_IdeaPad_S12_(3585182557).jpg"><img src="images/004_wc59992149.jpg" alt="004 · Masaru Kamikura · CC BY 2.0" height="165"></a>
@@ -43,8 +43,9 @@
 <a href="https://commons.wikimedia.org/wiki/File:Woman_shopping_for_storage_baskets_in_home_goods_store.jpg"><img src="images/124_wc198328349.jpg" alt="124 · Shixart1985 · CC BY 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Nvidia_promotional_model_holding_Lenovo_IdeaPad_S12_(3585185017).jpg"><img src="images/128_wc59992239.jpg" alt="128 · Masaru Kamikura · CC BY 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Elderly_woman_sitting_at_her_office_table_and_laughing_while_talking_on_the_phone.jpg"><img src="images/130_wc189825805.jpg" alt="130 · Shixart1985 · CC BY 2.0" height="165"></a>
+<a href="https://commons.wikimedia.org/wiki/File:Woman_looking_at_the_mirror_while_applying_makeup_with_a_brush.jpg"><img src="images/145_wc186094342.jpg" alt="145 · Shixart1985 · CC BY 2.0" height="165"></a>
 
-## 多人 · 24
+## 多人 · 26
 
 <a href="https://commons.wikimedia.org/wiki/File:17Baby_and_her_male_fan_holding_Logitech_G435_20230701a.jpg"><img src="images/002_wc133821164.jpg" alt="002 · Solomon203 · CC BY-SA 4.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Young_Women_Take_a_Selfie_-_Outside_St._Joseph%27s_Cathedral_-_Old_Quarter_-_Hanoi_-_Vietnam_(48071304958).jpg"><img src="images/003_wc80522458.jpg" alt="003 · Adam Jones from Kelowna, BC, Canada · CC BY-SA 2.0" height="165"></a>
@@ -70,8 +71,10 @@
 <a href="https://commons.wikimedia.org/wiki/File:Tony_Chen_and_Beryl_Hu_introduced_themselves,_Yuniko_Chung_left_side_on_the_stage_20240127.jpg"><img src="images/120_wc144926647.jpg" alt="120 · 玄史生 · CC0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Beryl_and_academic_dress_at_Dead_Island_2_event_20230422a.jpg"><img src="images/133_wc135076668.jpg" alt="133 · Solomon203 · CC BY-SA 4.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Tao_Chen,_APlus,_Twitch_signature_board,_Twitch_Fanny_Pack,_Twitch_notebooks_and_Logitech_G435_20230625.jpg"><img src="images/140_wc133570647.jpg" alt="140 · Solomon203 · CC BY-SA 4.0" height="165"></a>
+<a href="https://commons.wikimedia.org/wiki/File:Two_women_stand_in_a_dimly_lit_room,_showcasing_their_unique_fashion_choices.jpg"><img src="images/146_wc199468919.jpg" alt="146 · Shixart1985 · CC BY 2.0" height="165"></a>
+<a href="https://commons.wikimedia.org/wiki/File:Yuniko_Chung_and_Justdan_female_staff_standing_at_Monster_Hunter_Now_stage_event,_left_side_20240128b.jpg"><img src="images/148_wc144822280.jpg" alt="148 · Solomon203 · CC BY-SA 4.0" height="165"></a>
 
-## 遮挡 · 19
+## 遮挡 · 22
 
 <a href="https://commons.wikimedia.org/wiki/File:Yuniko_Chung_and_her_signature_at_her_booth_20230115.jpg"><img src="images/007_wc164555173.jpg" alt="007 · Solomon203 · CC BY-SA 4.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Chao_Tutu_standing_and_holding_wireless_microphone,_front_view_20221001c.jpg"><img src="images/010_wc123884127.jpg" alt="010 · Solomon203 · CC BY-SA 4.0" height="165"></a>
@@ -92,8 +95,11 @@
 <a href="https://commons.wikimedia.org/wiki/File:Dessert_vendor_Liouhe_Night_Market_Kaohsiung_May_2026.jpg"><img src="images/135_wc192476247.jpg" alt="135 · Heidi Meudt · CC BY 4.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Anna_Lee_talking_on_the_stage_20261220_160213.jpg"><img src="images/138_wc205185170.jpg" alt="138 · Solomon203 · CC BY-SA 4.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Kofan_crouching_and_talking_bad_puns_on_the_stage_20230716.jpg"><img src="images/139_wc134683514.jpg" alt="139 · Solomon203 · CC BY-SA 4.0" height="165"></a>
+<a href="https://commons.wikimedia.org/wiki/File:Tired_woman_sitting_in_front_of_a_vintage_typewriter.jpg"><img src="images/141_wc189175795.jpg" alt="141 · Shixart1985 · CC BY 2.0" height="165"></a>
+<a href="https://commons.wikimedia.org/wiki/File:Woman_and_dog_share_a_moment_indoors_while_sitting_on_the_floor_in_a_cozy_space.jpg"><img src="images/147_wc200282991.jpg" alt="147 · Shixart1985 · CC BY 2.0" height="165"></a>
+<a href="https://commons.wikimedia.org/wiki/File:Man_holding_a_smartphone_while_pushing_a_shopping_cart_in_a_grocery_store_during_daytime.jpg"><img src="images/150_wc186371628.jpg" alt="150 · Shixart1985 · CC BY 2.0" height="165"></a>
 
-## 夜景弱光 · 19
+## 夜景弱光 · 22
 
 <a href="https://commons.wikimedia.org/wiki/File:Tired_businesswoman_in_a_dark_room_thinking_while_holding_glasses_near_a_laptop_and_a_notebook.jpg"><img src="images/020_wc186926189.jpg" alt="020 · Shixart1985 · CC BY 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:AnnSophie_Replay_(c)_Leoni_Marie_H%C3%BCbner.jpg"><img src="images/021_wc99983419.jpg" alt="021 · Leoni Marie Hübner · CC BY-SA 4.0" height="165"></a>
@@ -114,6 +120,9 @@
 <a href="https://commons.wikimedia.org/wiki/File:Woman_sitting_on_the_floor_and_looking_through_the_window_while_holding_an_old_book.jpg"><img src="images/116_wc189175814.jpg" alt="116 · Shixart1985 · CC BY 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Man_using_smartphone_in_modern_kitchen_while_smiling_and_enjoying_the_moment.jpg"><img src="images/117_wc199468910.jpg" alt="117 · Shixart1985 · CC BY 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Low_key_portrait_-_Creative_Commons_by_gnuckx_(5387642302).jpg"><img src="images/122_wc24526446.jpg" alt="122 · gnuckx · CC BY 2.0" height="165"></a>
+<a href="https://commons.wikimedia.org/wiki/File:Vendor_Liouhe_Night_Market_Kaohsiung_May_2026.jpg"><img src="images/142_wc192476264.jpg" alt="142 · Heidi Meudt · CC BY 4.0" height="165"></a>
+<a href="https://commons.wikimedia.org/wiki/File:Woman_checking_her_hairstyle_in_the_mirror.jpg"><img src="images/143_wc186271896.jpg" alt="143 · Shixart1985 · CC BY 2.0" height="165"></a>
+<a href="https://commons.wikimedia.org/wiki/File:Man_grooming_in_a_modern_bathroom_mirror_during_evening_hours_while_checking_reflection.jpg"><img src="images/144_wc186371620.jpg" alt="144 · Shixart1985 · CC BY 2.0" height="165"></a>
 
 ## 精细边缘 · 6
 
@@ -124,7 +133,7 @@
 <a href="https://commons.wikimedia.org/wiki/File:Woman_with_blue_eyes_sitting_on_her_makeup_table_and_smiling.jpg"><img src="images/103_wc186271934.jpg" alt="103 · Shixart1985 · CC BY 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Elitegroup_promotional_model_at_Computex_20100605a.jpg"><img src="images/137_wc58874924.jpg" alt="137 · 欣盈 · CC BY-SA 2.0" height="165"></a>
 
-## 相似前背景 · 12
+## 相似前背景 · 13
 
 <a href="https://commons.wikimedia.org/wiki/File:A_woman_with_curly_hair_stands_in_an_old_corridor,_softly_touching_her_face_as_she_gazes_pensively.jpg"><img src="images/034_wc199522455.jpg" alt="034 · Shixart1985 · CC BY 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Woman_with_curly_blonde_hair_and_stylish_suit_coat_talking_on_the_phone_and_rising_her_hand.jpg"><img src="images/043_wc191484241.jpg" alt="043 · Shixart1985 · CC BY 2.0" height="165"></a>
@@ -138,6 +147,7 @@
 <a href="https://commons.wikimedia.org/wiki/File:Middle-aged_woman_taking_medication_while_sitting_on_a_couch_in_a_living_room.jpg"><img src="images/125_wc201267191.jpg" alt="125 · Shixart1985 · CC BY 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Ozone_Gaming_promotional_model_at_Computex_20100605b.jpg"><img src="images/126_wc58875410.jpg" alt="126 · 欣盈 · CC BY-SA 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Woman_shopping_for_appliances_in_a_store_with_washing_machines_and_dryers_on_display.jpg"><img src="images/132_wc198256640.jpg" alt="132 · Shixart1985 · CC BY 2.0" height="165"></a>
+<a href="https://commons.wikimedia.org/wiki/File:Woman_pushing_a_shopping_cart_at_a_store_while_smiling.jpg"><img src="images/149_wc198049054.jpg" alt="149 · Shixart1985 · CC BY 2.0" height="165"></a>
 
 ## 复杂光照 · 9
 
