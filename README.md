@@ -1,4 +1,4 @@
-# 人物分割 · 110 张数据预览
+# 人物分割 · 120 张数据预览
 
 [采集程序](https://github.com/ZIRENLI-001/photo_dataset/tree/main) · [逐图署名、原图地址及校验值](credits.csv)
 
@@ -6,7 +6,7 @@
 
 点击预览查看来源。按主标签分组，每张只计一次。
 
-## 手持物 · 27
+## 手持物 · 31
 
 <a href="https://commons.wikimedia.org/wiki/File:Beryl_talking_and_holding_Mentos_glass_jar_20230422b.jpg"><img src="images/001_wc135073522.jpg" alt="001 · Solomon203 · CC BY-SA 4.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Nvidia_promotional_model_holding_Lenovo_IdeaPad_S12_(3585182557).jpg"><img src="images/004_wc59992149.jpg" alt="004 · Masaru Kamikura · CC BY 2.0" height="165"></a>
@@ -35,8 +35,12 @@
 <a href="https://commons.wikimedia.org/wiki/File:Niniru_holding_microphone_and_ROG_logo_cards_on_the_stage,_front_view_20241221a.jpg"><img src="images/102_wc158626995.jpg" alt="102 · Solomon203 · CC BY-SA 4.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Woman_with_blonde_curly_hair_putting_on_makeup_powder_and_smiling.jpg"><img src="images/106_wc186271931.jpg" alt="106 · Shixart1985 · CC BY 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Woman_waves_while_talking_on_the_phone_outside_a_building_with_a_yellow_wall.jpg"><img src="images/109_wc198049104.jpg" alt="109 · Shixart1985 · CC BY 2.0" height="165"></a>
+<a href="https://commons.wikimedia.org/wiki/File:Fan_Yun_Fei_at_Taipei_Bade_Flagship_Store,_Sinya_Digital_20221001a.jpg"><img src="images/111_wc123811206.jpg" alt="111 · Solomon203 · CC BY-SA 4.0" height="165"></a>
+<a href="https://commons.wikimedia.org/wiki/File:Woman_shopping_for_plants_in_a_store_with_shopping_cart_in_the_background_in_a_large_indoor_space.jpg"><img src="images/115_wc198328344.jpg" alt="115 · Shixart1985 · CC BY 2.0" height="165"></a>
+<a href="https://commons.wikimedia.org/wiki/File:Lin_Daiying_holding_a_microphone_and_giving_a_finger_heart_20220729.jpg"><img src="images/118_wc121226191.jpg" alt="118 · Solomon203 · CC BY-SA 4.0" height="165"></a>
+<a href="https://commons.wikimedia.org/wiki/File:Woman_talking_on_her_phone_while_standing_outside_a_building_with_yellow_walls_and_a_metal_staircase_in_the_background.jpg"><img src="images/119_wc198049084.jpg" alt="119 · Shixart1985 · CC BY 2.0" height="165"></a>
 
-## 多人 · 19
+## 多人 · 22
 
 <a href="https://commons.wikimedia.org/wiki/File:17Baby_and_her_male_fan_holding_Logitech_G435_20230701a.jpg"><img src="images/002_wc133821164.jpg" alt="002 · Solomon203 · CC BY-SA 4.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Young_Women_Take_a_Selfie_-_Outside_St._Joseph%27s_Cathedral_-_Old_Quarter_-_Hanoi_-_Vietnam_(48071304958).jpg"><img src="images/003_wc80522458.jpg" alt="003 · Adam Jones from Kelowna, BC, Canada · CC BY-SA 2.0" height="165"></a>
@@ -57,6 +61,9 @@
 <a href="https://commons.wikimedia.org/wiki/File:Beryl_Hu_and_Yuniko_Chung_standing_on_the_stage_20240127a.jpg"><img src="images/096_wc145372210.jpg" alt="096 · Solomon203 · CC BY-SA 4.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Couple_holding_hands_and_bouquet_on_stone_steps_during_an_outdoor_evening_walk.jpg"><img src="images/108_wc202677608.jpg" alt="108 · Shixart1985 · CC BY 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:FireFly_standing_and_holding_Samsung_microphone,_left_side_20241221.jpg"><img src="images/110_wc157927395.jpg" alt="110 · Solomon203 · CC BY-SA 4.0" height="165"></a>
+<a href="https://commons.wikimedia.org/wiki/File:Couple_Snap_a_Selfie_-_Skopje_-_Macedonia.jpg"><img src="images/112_wc29840844.jpg" alt="112 · Adam Jones, Ph.D. · CC BY-SA 3.0" height="165"></a>
+<a href="https://commons.wikimedia.org/wiki/File:Byun_Ha-yul_and_her_male_fan_holding_their_photo_at_the_glass_house_20251005.jpg"><img src="images/114_wc176138930.jpg" alt="114 · Solomon203 · CC BY-SA 4.0" height="165"></a>
+<a href="https://commons.wikimedia.org/wiki/File:Tony_Chen_and_Beryl_Hu_introduced_themselves,_Yuniko_Chung_left_side_on_the_stage_20240127.jpg"><img src="images/120_wc144926647.jpg" alt="120 · 玄史生 · CC0" height="165"></a>
 
 ## 遮挡 · 14
 
@@ -75,7 +82,7 @@
 <a href="https://commons.wikimedia.org/wiki/File:Woman_drinks_from_a_glass_while_working_on_a_laptop.jpg"><img src="images/101_wc193756480.jpg" alt="101 · Shixart1985 · CC BY 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Chang_Tao-tzu_holding_microphone_and_talking_at_Sony_Taiwan_booth,_front_view_20251017b.jpg"><img src="images/104_wc176891909.jpg" alt="104 · Solomon203 · CC BY-SA 4.0" height="165"></a>
 
-## 夜景弱光 · 16
+## 夜景弱光 · 18
 
 <a href="https://commons.wikimedia.org/wiki/File:Tired_businesswoman_in_a_dark_room_thinking_while_holding_glasses_near_a_laptop_and_a_notebook.jpg"><img src="images/020_wc186926189.jpg" alt="020 · Shixart1985 · CC BY 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:AnnSophie_Replay_(c)_Leoni_Marie_H%C3%BCbner.jpg"><img src="images/021_wc99983419.jpg" alt="021 · Leoni Marie Hübner · CC BY-SA 4.0" height="165"></a>
@@ -93,6 +100,8 @@
 <a href="https://commons.wikimedia.org/wiki/File:Elderly_man_sits_with_globe_while_wearing_a_mask_in_a_dimly_lit_room.jpg"><img src="images/095_wc198191906.jpg" alt="095 · Shixart1985 · CC BY 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Woman_applies_makeup_while_looking_in_a_decorated_phone_mirror_at_home_during_a_cozy_afternoon.jpg"><img src="images/100_wc195948371.jpg" alt="100 · Shixart1985 · CC BY 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Selfie_of_ryan_at_a_night_in_opening_salvo_kalibo,_aklan..jpg"><img src="images/107_wc203374841.jpg" alt="107 · Prince sweetboy · CC BY-SA 3.0" height="165"></a>
+<a href="https://commons.wikimedia.org/wiki/File:Woman_sitting_on_the_floor_and_looking_through_the_window_while_holding_an_old_book.jpg"><img src="images/116_wc189175814.jpg" alt="116 · Shixart1985 · CC BY 2.0" height="165"></a>
+<a href="https://commons.wikimedia.org/wiki/File:Man_using_smartphone_in_modern_kitchen_while_smiling_and_enjoying_the_moment.jpg"><img src="images/117_wc199468910.jpg" alt="117 · Shixart1985 · CC BY 2.0" height="165"></a>
 
 ## 精细边缘 · 5
 
@@ -135,11 +144,12 @@
 <a href="https://commons.wikimedia.org/wiki/File:A_young_woman_with_a_straw_hat_sits_on_the_steps_of_a_camper,_joyfully_holding_a_camera.jpg"><img src="images/080_wc190809009.jpg" alt="080 · Shixart1985 · CC BY 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Woman_sits_at_a_desk_with_a_laptop_and_writes_notes.jpg"><img src="images/092_wc194137065.jpg" alt="092 · Shixart1985 · CC BY 2.0" height="165"></a>
 
-## 动态 · 5
+## 动态 · 6
 
 <a href="https://commons.wikimedia.org/wiki/File:Jump!!_(6066734708).jpg"><img src="images/046_wc34928684.jpg" alt="046 · Sander van der Wel from Netherlands · CC BY-SA 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Woman_walking_on_the_street_in_an_affirmative_way_(50138781716).jpg"><img src="images/060_wc95135332.jpg" alt="060 · Pedro Ribeiro Simões from Lisboa, Portugal · CC BY 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Woman_walking_with_a_goat_along_a_wooden_fence_in_a_sunny_rural_setting.jpg"><img src="images/062_wc187273052.jpg" alt="062 · Shixart1985 · CC BY 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Woman_using_elliptical_machine_for_workout_at_home_gym.jpg"><img src="images/064_wc199474113.jpg" alt="064 · Shixart1985 · CC BY 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Jumping_woman_with_green_shirt_and_black_and_white_socks_and_sleeves.jpg"><img src="images/090_wc17641007.jpg" alt="090 · Exey Panteleev · CC BY 2.0" height="165"></a>
+<a href="https://commons.wikimedia.org/wiki/File:Pilgrims_and_People_around_the_Holy_shrine_of_Imam_Reza_at_Niruz_days_-_Mashhad_-_Khorasan_-_Iran_064.JPG"><img src="images/113_wc32274888.jpg" alt="113 · Sonia Sevilla · CC0" height="165"></a>
 
