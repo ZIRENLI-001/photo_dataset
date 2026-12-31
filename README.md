@@ -1,4 +1,4 @@
-# 人物分割 · 30 张数据预览
+# 人物分割 · 40 张数据预览
 
 [采集程序](https://github.com/ZIRENLI-001/photo_dataset/tree/main) · [逐图署名、原图地址及校验值](credits.csv)
 
@@ -6,7 +6,7 @@
 
 点击预览查看来源。按主标签分组，每张只计一次。
 
-## 手持物 · 14
+## 手持物 · 16
 
 <a href="https://commons.wikimedia.org/wiki/File:Beryl_talking_and_holding_Mentos_glass_jar_20230422b.jpg"><img src="images/001_wc135073522.jpg" alt="001 · Solomon203 · CC BY-SA 4.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Nvidia_promotional_model_holding_Lenovo_IdeaPad_S12_(3585182557).jpg"><img src="images/004_wc59992149.jpg" alt="004 · Masaru Kamikura · CC BY 2.0" height="165"></a>
@@ -22,8 +22,10 @@
 <a href="https://commons.wikimedia.org/wiki/File:Beryl_recording_at_Mask-of-the-Lunar-Eclipse_trial_play_20230205.jpg"><img src="images/024_wc128739875.jpg" alt="024 · Solomon203 · CC BY-SA 4.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Woman_enjoys_drink_and_food_at_fast_food_restaurant.jpg"><img src="images/026_wc198328315.jpg" alt="026 · Shixart1985 · CC BY 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Woman_enjoying_music_while_sitting_on_floor_with_vinyl_record_player_in_cozy_room.jpg"><img src="images/028_wc186092843.jpg" alt="028 · Shixart1985 · CC BY 2.0" height="165"></a>
+<a href="https://commons.wikimedia.org/wiki/File:A_man_dressed_in_a_dark_coat_and_black_hat_pours_tea_from_a_white_teapot_into_a_cup_on_a_balcony.jpg"><img src="images/031_wc192511198.jpg" alt="031 · Shixart1985 · CC BY 2.0" height="165"></a>
+<a href="https://commons.wikimedia.org/wiki/File:Woman_drinks_coffee_while_sitting_at_a_table_with_a_croissant_in_a_cafe.jpg"><img src="images/039_wc198099668.jpg" alt="039 · Shixart1985 · CC BY 2.0" height="165"></a>
 
-## 多人 · 8
+## 多人 · 9
 
 <a href="https://commons.wikimedia.org/wiki/File:17Baby_and_her_male_fan_holding_Logitech_G435_20230701a.jpg"><img src="images/002_wc133821164.jpg" alt="002 · Solomon203 · CC BY-SA 4.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Young_Women_Take_a_Selfie_-_Outside_St._Joseph%27s_Cathedral_-_Old_Quarter_-_Hanoi_-_Vietnam_(48071304958).jpg"><img src="images/003_wc80522458.jpg" alt="003 · Adam Jones from Kelowna, BC, Canada · CC BY-SA 2.0" height="165"></a>
@@ -33,29 +35,37 @@
 <a href="https://commons.wikimedia.org/wiki/File:Zackyo,_Chao_Tutu_and_Kazuya_holding_Monster_Energy_cans_20220917a.jpg"><img src="images/014_wc123189596.jpg" alt="014 · Solomon203 · CC BY-SA 4.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Aphro_Lin_and_her_male_fan_standing_and_holding_her_signature_board_20230624.jpg"><img src="images/015_wc133525959.jpg" alt="015 · Solomon203 · CC BY-SA 4.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Two_girls_dressed_up_2009.jpg"><img src="images/027_wc186802050.jpg" alt="027 · RageZ · CC BY 2.0" height="165"></a>
+<a href="https://commons.wikimedia.org/wiki/File:AMD_promotional_model_at_Computex_20130607f.jpg"><img src="images/040_wc59857206.jpg" alt="040 · Quintin Lin · CC BY-SA 2.0" height="165"></a>
 
-## 遮挡 · 4
+## 遮挡 · 5
 
 <a href="https://commons.wikimedia.org/wiki/File:Yuniko_Chung_and_her_signature_at_her_booth_20230115.jpg"><img src="images/007_wc164555173.jpg" alt="007 · Solomon203 · CC BY-SA 4.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Chao_Tutu_standing_and_holding_wireless_microphone,_front_view_20221001c.jpg"><img src="images/010_wc123884127.jpg" alt="010 · Solomon203 · CC BY-SA 4.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Woman_on_Motorbike_in_Market_-_Lang_Son_-_Vietnam_(48141821977).jpg"><img src="images/025_wc80522791.jpg" alt="025 · Adam Jones from Kelowna, BC, Canada · CC BY-SA 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Woman_in_Market_-_Lang_Son_-_Vietnam_-_02_(48141731731).jpg"><img src="images/030_wc80522794.jpg" alt="030 · Adam Jones from Kelowna, BC, Canada · CC BY-SA 2.0" height="165"></a>
+<a href="https://commons.wikimedia.org/wiki/File:Woman_sitting_on_the_floor_drinking_water_from_a_glass_in_a_living_room.jpg"><img src="images/033_wc201271212.jpg" alt="033 · Shixart1985 · CC BY 2.0" height="165"></a>
 
-## 夜景弱光 · 4
+## 夜景弱光 · 7
 
 <a href="https://commons.wikimedia.org/wiki/File:Tired_businesswoman_in_a_dark_room_thinking_while_holding_glasses_near_a_laptop_and_a_notebook.jpg"><img src="images/020_wc186926189.jpg" alt="020 · Shixart1985 · CC BY 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:AnnSophie_Replay_(c)_Leoni_Marie_H%C3%BCbner.jpg"><img src="images/021_wc99983419.jpg" alt="021 · Leoni Marie Hübner · CC BY-SA 4.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Two_depressed_women_engage_in_an_intimate_discussion.jpg"><img src="images/022_wc199468918.jpg" alt="022 · Shixart1985 · CC BY 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Tattooed_woman_putting_a_makeup_on_her_face.jpg"><img src="images/029_wc133037309.jpg" alt="029 · Nenad Stojkovic · CC BY 2.0" height="165"></a>
+<a href="https://commons.wikimedia.org/wiki/File:Woman_in_plaid_pants_sitting_on_the_floor_by_the_window_while_talking_on_the_phone.jpg"><img src="images/035_wc189175807.jpg" alt="035 · Shixart1985 · CC BY 2.0" height="165"></a>
+<a href="https://commons.wikimedia.org/wiki/File:DSC_9204_A_woman_laughing_and_enjoying_a_drink_while_seated_at_a_lively_neon-lit_bar.jpg"><img src="images/036_wc197297042.jpg" alt="036 · PattayaPatrol · CC BY-SA 4.0" height="165"></a>
+<a href="https://commons.wikimedia.org/wiki/File:Stressed_woman_working_in_home_kitchen_looking_at_the_laptop.jpg"><img src="images/038_wc194107440.jpg" alt="038 · Shixart1985 · CC BY 2.0" height="165"></a>
 
-## 精细边缘 · 0
+## 精细边缘 · 1
 
+<a href="https://commons.wikimedia.org/wiki/File:Woman_holding_a_strand_of_her_hair_and_looking_in_the_mirror.jpg"><img src="images/032_wc186271898.jpg" alt="032 · Shixart1985 · CC BY 2.0" height="165"></a>
 
-## 相似前背景 · 0
+## 相似前背景 · 1
 
+<a href="https://commons.wikimedia.org/wiki/File:A_woman_with_curly_hair_stands_in_an_old_corridor,_softly_touching_her_face_as_she_gazes_pensively.jpg"><img src="images/034_wc199522455.jpg" alt="034 · Shixart1985 · CC BY 2.0" height="165"></a>
 
-## 复杂光照 · 0
+## 复杂光照 · 1
 
+<a href="https://commons.wikimedia.org/wiki/File:Woman_sitting_at_the_table_and_looking_at_the_mirror.jpg"><img src="images/037_wc191162052.jpg" alt="037 · Shixart1985 · CC BY 2.0" height="165"></a>
 
 ## 特殊姿态 · 0
 
