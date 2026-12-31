@@ -1,0 +1,53 @@
+{
+  "total": 1000,
+  "vertical": 867,
+  "originals": 1000,
+  "live": 5,
+  "target": {
+    "手持物": 250,
+    "夜景弱光": 150,
+    "多人": 150,
+    "遮挡": 150,
+    "相似前背景": 80,
+    "复杂光照": 70,
+    "特殊姿态": 50,
+    "精细边缘": 50,
+    "动态": 50
+  },
+  "counts": {
+    "手持物": 250,
+    "多人": 150,
+    "遮挡": 150,
+    "夜景弱光": 150,
+    "精细边缘": 50,
+    "相似前背景": 80,
+    "复杂光照": 70,
+    "特殊姿态": 50,
+    "动态": 50
+  },
+  "bytes": 7228156436,
+  "pending": 0,
+  "issues": [],
+  "unique_sha256": 1000,
+  "minimum_short_side": 1282,
+  "sources": {
+    "commons.wikimedia.org": 992,
+    "www.tainan.gov.tw": 7,
+    "www.taichung.gov.tw": 1
+  },
+  "license_counts": {
+    "CC BY-SA 4.0": 247,
+    "CC BY-SA 2.0": 59,
+    "CC BY 2.0": 551,
+    "CC0": 24,
+    "CC BY-SA 3.0": 19,
+    "CC BY 4.0": 80,
+    "網站資料開放宣告（待逐項核實）": 7,
+    "CC BY 3.0": 12,
+    "政府網站資料開放宣告（待逐項核實）": 1
+  },
+  "commercial_training_cleared": 0,
+  "product_demo": 40,
+  "attribution_count": 195,
+  "over_65MP": 1
+}

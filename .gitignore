@@ -9,6 +9,7 @@
 !/tests/*.py
 !/reports/
 !/reports/summary.json
+!/reports/summary_1000.json
 
 # 即使后续开放更多目录，也不自动收录本地素材、模型或授权记录。
 **/__pycache__/
