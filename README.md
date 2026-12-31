@@ -1,4 +1,4 @@
-# 人物分割 · 70 张数据预览
+# 人物分割 · 80 张数据预览
 
 [采集程序](https://github.com/ZIRENLI-001/photo_dataset/tree/main) · [逐图署名、原图地址及校验值](credits.csv)
 
@@ -6,7 +6,7 @@
 
 点击预览查看来源。按主标签分组，每张只计一次。
 
-## 手持物 · 22
+## 手持物 · 23
 
 <a href="https://commons.wikimedia.org/wiki/File:Beryl_talking_and_holding_Mentos_glass_jar_20230422b.jpg"><img src="images/001_wc135073522.jpg" alt="001 · Solomon203 · CC BY-SA 4.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Nvidia_promotional_model_holding_Lenovo_IdeaPad_S12_(3585182557).jpg"><img src="images/004_wc59992149.jpg" alt="004 · Masaru Kamikura · CC BY 2.0" height="165"></a>
@@ -30,8 +30,9 @@
 <a href="https://commons.wikimedia.org/wiki/File:Rural_Woman_with_Umbrella_-_Muong_Thanh_Valley_-_Dien_Bien_Phu_-_Vietnam_-_01_(48178467456).jpg"><img src="images/056_wc80523006.jpg" alt="056 · Adam Jones from Kelowna, BC, Canada · CC BY-SA 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:QNAP_Systems_promotional_model_at_Computex_20130607.jpg"><img src="images/058_wc59143216.jpg" alt="058 · Quintin Lin · CC BY-SA 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Woman_sits_at_yellow_table_using_smartphone_in_outdoor_cafe.jpg"><img src="images/067_wc198049070.jpg" alt="067 · Shixart1985 · CC BY 2.0" height="165"></a>
+<a href="https://commons.wikimedia.org/wiki/File:ZhaZha_saying_hello_at_Crucial_booth_20231216.jpg"><img src="images/072_wc142328620.jpg" alt="072 · Solomon203 · CC BY-SA 4.0" height="165"></a>
 
-## 多人 · 10
+## 多人 · 11
 
 <a href="https://commons.wikimedia.org/wiki/File:17Baby_and_her_male_fan_holding_Logitech_G435_20230701a.jpg"><img src="images/002_wc133821164.jpg" alt="002 · Solomon203 · CC BY-SA 4.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Young_Women_Take_a_Selfie_-_Outside_St._Joseph%27s_Cathedral_-_Old_Quarter_-_Hanoi_-_Vietnam_(48071304958).jpg"><img src="images/003_wc80522458.jpg" alt="003 · Adam Jones from Kelowna, BC, Canada · CC BY-SA 2.0" height="165"></a>
@@ -43,8 +44,9 @@
 <a href="https://commons.wikimedia.org/wiki/File:Two_girls_dressed_up_2009.jpg"><img src="images/027_wc186802050.jpg" alt="027 · RageZ · CC BY 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:AMD_promotional_model_at_Computex_20130607f.jpg"><img src="images/040_wc59857206.jpg" alt="040 · Quintin Lin · CC BY-SA 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:PinpinPonpon_playing_at_Microsoft_Taiwan_booth,_her_male_staff_recording_20231126b.jpg"><img src="images/044_wc142767451.jpg" alt="044 · Solomon203 · CC BY-SA 4.0" height="165"></a>
+<a href="https://commons.wikimedia.org/wiki/File:Tina_walking,_Beryl_recording_at_Koei_Tecmo_Taiwan_booth_20230205.jpg"><img src="images/079_wc128928374.jpg" alt="079 · Solomon203 · CC BY-SA 4.0" height="165"></a>
 
-## 遮挡 · 10
+## 遮挡 · 12
 
 <a href="https://commons.wikimedia.org/wiki/File:Yuniko_Chung_and_her_signature_at_her_booth_20230115.jpg"><img src="images/007_wc164555173.jpg" alt="007 · Solomon203 · CC BY-SA 4.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Chao_Tutu_standing_and_holding_wireless_microphone,_front_view_20221001c.jpg"><img src="images/010_wc123884127.jpg" alt="010 · Solomon203 · CC BY-SA 4.0" height="165"></a>
@@ -56,8 +58,10 @@
 <a href="https://commons.wikimedia.org/wiki/File:Woman_enjoys_hot_drink_on_balcony_closeup.jpg"><img src="images/052_wc193756490.jpg" alt="052 · Shixart1985 · CC BY 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Tired_woman_stands_by_window_with_her_hands_on_her_face.jpg"><img src="images/065_wc192534267.jpg" alt="065 · Shixart1985 · CC BY 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Beryl_holding_So-net_official_iPad_on_the_stage_20220731.jpg"><img src="images/066_wc121285730.jpg" alt="066 · Solomon203 · CC BY-SA 4.0" height="165"></a>
+<a href="https://commons.wikimedia.org/wiki/File:Stressed_woman_sitting_at_her_office_table_while_having_a_headache.jpg"><img src="images/077_wc191483683.jpg" alt="077 · Shixart1985 · CC BY 2.0" height="165"></a>
+<a href="https://commons.wikimedia.org/wiki/File:Woman_behind_the_window_talking_on_the_phone.jpg"><img src="images/078_wc189175802.jpg" alt="078 · Shixart1985 · CC BY 2.0" height="165"></a>
 
-## 夜景弱光 · 9
+## 夜景弱光 · 10
 
 <a href="https://commons.wikimedia.org/wiki/File:Tired_businesswoman_in_a_dark_room_thinking_while_holding_glasses_near_a_laptop_and_a_notebook.jpg"><img src="images/020_wc186926189.jpg" alt="020 · Shixart1985 · CC BY 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:AnnSophie_Replay_(c)_Leoni_Marie_H%C3%BCbner.jpg"><img src="images/021_wc99983419.jpg" alt="021 · Leoni Marie Hübner · CC BY-SA 4.0" height="165"></a>
@@ -68,13 +72,14 @@
 <a href="https://commons.wikimedia.org/wiki/File:Stressed_woman_working_in_home_kitchen_looking_at_the_laptop.jpg"><img src="images/038_wc194107440.jpg" alt="038 · Shixart1985 · CC BY 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Portraet_rembrandt_licht.jpg"><img src="images/049_wc179022809.jpg" alt="049 · Jill Diefenbach · CC BY-SA 4.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Woman_talking_on_a_mobile_phone_while_standing_on_stairs_near_a_bright_yellow_wall.jpg"><img src="images/061_wc198049080.jpg" alt="061 · Shixart1985 · CC BY 2.0" height="165"></a>
+<a href="https://commons.wikimedia.org/wiki/File:Woman_using_lamp_at_home_in_living_room_during_evening_time.jpg"><img src="images/073_wc198256655.jpg" alt="073 · Shixart1985 · CC BY 2.0" height="165"></a>
 
 ## 精细边缘 · 2
 
 <a href="https://commons.wikimedia.org/wiki/File:Woman_holding_a_strand_of_her_hair_and_looking_in_the_mirror.jpg"><img src="images/032_wc186271898.jpg" alt="032 · Shixart1985 · CC BY 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Promotional_model_wearing_Adidas_sports_bra,_Taipei_Game_Show_20080124.jpg"><img src="images/054_wc4387425.jpg" alt="054 · Chung Keng Ryu or LU Chung Keng · CC BY-SA 2.0" height="165"></a>
 
-## 相似前背景 · 6
+## 相似前背景 · 8
 
 <a href="https://commons.wikimedia.org/wiki/File:A_woman_with_curly_hair_stands_in_an_old_corridor,_softly_touching_her_face_as_she_gazes_pensively.jpg"><img src="images/034_wc199522455.jpg" alt="034 · Shixart1985 · CC BY 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Woman_with_curly_blonde_hair_and_stylish_suit_coat_talking_on_the_phone_and_rising_her_hand.jpg"><img src="images/043_wc191484241.jpg" alt="043 · Shixart1985 · CC BY 2.0" height="165"></a>
@@ -82,19 +87,24 @@
 <a href="https://commons.wikimedia.org/wiki/File:Ted_Lau_talking_and_holding_Taiwan_Betrayed_20221030c.jpg"><img src="images/057_wc124779367.jpg" alt="057 · Solomon203 · CC BY-SA 4.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Woman_shopping_at_a_store_while_smiling_and_holding_sunglasses_in_a_shopping_cart.jpg"><img src="images/063_wc198049063.jpg" alt="063 · Shixart1985 · CC BY 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Vendor_at_Shilin_Night_Market_-_Taipei_-_Taiwan_(40913287833).jpg"><img src="images/068_wc79055578.jpg" alt="068 · Adam Jones from Kelowna, BC, Canada · CC BY-SA 2.0" height="165"></a>
+<a href="https://commons.wikimedia.org/wiki/File:Young_woman_applying_skincare_products_in_a_bathroom.jpg"><img src="images/071_wc194185177.jpg" alt="071 · Shixart1985 · CC BY 2.0" height="165"></a>
+<a href="https://commons.wikimedia.org/wiki/File:Eddy_Harris_2016.jpg"><img src="images/075_wc59314295.jpg" alt="075 · Eddyharris · CC BY-SA 4.0" height="165"></a>
 
-## 复杂光照 · 2
+## 复杂光照 · 3
 
 <a href="https://commons.wikimedia.org/wiki/File:Woman_sitting_at_the_table_and_looking_at_the_mirror.jpg"><img src="images/037_wc191162052.jpg" alt="037 · Shixart1985 · CC BY 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Young_man_typing_on_laptop_in_cafe_while_celebrating_a_special_occasion_with_a_festive_atmosphere.jpg"><img src="images/053_wc186372462.jpg" alt="053 · Shixart1985 · CC BY 2.0" height="165"></a>
+<a href="https://commons.wikimedia.org/wiki/File:CocoPie_talking_on_the_stage,_left_side_20230226.jpg"><img src="images/076_wc129103690.jpg" alt="076 · Solomon203 · CC BY-SA 4.0" height="165"></a>
 
-## 特殊姿态 · 5
+## 特殊姿态 · 7
 
 <a href="https://commons.wikimedia.org/wiki/File:Woman_using_smartphone_while_practicing_yoga_in_home_living_room.jpg"><img src="images/041_wc186098196.jpg" alt="041 · Shixart1985 · CC BY 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Beryl_holding_So-net_official_microphone_on_the_stage,_right_side_20220731b.jpg"><img src="images/050_wc121285928.jpg" alt="050 · Solomon203 · CC BY-SA 4.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Woman_exercises_at_home_using_a_fitness_mat_and_weights_in_living_room.jpg"><img src="images/059_wc197584215.jpg" alt="059 · Shixart1985 · CC BY 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Woman_sitting_on_the_floor_of_a_cozy_living_room.jpg"><img src="images/069_wc191778287.jpg" alt="069 · Shixart1985 · CC BY 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Tired_woman_sitting_on_the_floor_inside_a_glass_door_house_with_hands_on_her_face.jpg"><img src="images/070_wc192534266.jpg" alt="070 · Shixart1985 · CC BY 2.0" height="165"></a>
+<a href="https://commons.wikimedia.org/wiki/File:Woman_performing_strength_training_exercise_in_a_gym_during_evening_hours_for_fitness_and_health_improvement.jpg"><img src="images/074_wc193581644.jpg" alt="074 · Shixart1985 · CC BY 2.0" height="165"></a>
+<a href="https://commons.wikimedia.org/wiki/File:A_young_woman_with_a_straw_hat_sits_on_the_steps_of_a_camper,_joyfully_holding_a_camera.jpg"><img src="images/080_wc190809009.jpg" alt="080 · Shixart1985 · CC BY 2.0" height="165"></a>
 
 ## 动态 · 4
 
