@@ -1,6 +1,12 @@
+# Python 3.12 · tested runtime versions
+# Image inspection, face detection and video decoding
 numpy==2.6.0
 opencv-python-headless==5.1.0.95
 pillow==13.0.0
+
+# Local CLIP inference (model weights are fetched by portrait setup)
 onnxruntime==1.32.0
 tokenizers==1.0.1
+
+# Image search, download and model setup
 requests==2.34.2

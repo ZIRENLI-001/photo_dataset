@@ -1,4 +1,4 @@
-# Only tracked software and aggregate reports belong here.
+# main 仅收录代码、文档和汇总。图片预览单独发布到 samples-200。
 *
 !/.gitignore
 !/README.md
@@ -9,3 +9,16 @@
 !/tests/*.py
 !/reports/
 !/reports/summary.json
+
+# 即使后续开放更多目录，也不自动收录本地素材、模型或授权记录。
+**/__pycache__/
+**/.venv/
+**/.env*
+**/models/
+**/images/
+**/cards/
+**/review.csv
+**/labels.csv
+**/provenance.csv
+**/*.onnx
+**/*.part
