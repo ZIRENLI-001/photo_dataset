@@ -1,4 +1,4 @@
-# 人物分割 · 130 张数据预览
+# 人物分割 · 140 张数据预览
 
 [采集程序](https://github.com/ZIRENLI-001/photo_dataset/tree/main) · [逐图署名、原图地址及校验值](credits.csv)
 
@@ -44,7 +44,7 @@
 <a href="https://commons.wikimedia.org/wiki/File:Nvidia_promotional_model_holding_Lenovo_IdeaPad_S12_(3585185017).jpg"><img src="images/128_wc59992239.jpg" alt="128 · Masaru Kamikura · CC BY 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Elderly_woman_sitting_at_her_office_table_and_laughing_while_talking_on_the_phone.jpg"><img src="images/130_wc189825805.jpg" alt="130 · Shixart1985 · CC BY 2.0" height="165"></a>
 
-## 多人 · 22
+## 多人 · 24
 
 <a href="https://commons.wikimedia.org/wiki/File:17Baby_and_her_male_fan_holding_Logitech_G435_20230701a.jpg"><img src="images/002_wc133821164.jpg" alt="002 · Solomon203 · CC BY-SA 4.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Young_Women_Take_a_Selfie_-_Outside_St._Joseph%27s_Cathedral_-_Old_Quarter_-_Hanoi_-_Vietnam_(48071304958).jpg"><img src="images/003_wc80522458.jpg" alt="003 · Adam Jones from Kelowna, BC, Canada · CC BY-SA 2.0" height="165"></a>
@@ -68,8 +68,10 @@
 <a href="https://commons.wikimedia.org/wiki/File:Couple_Snap_a_Selfie_-_Skopje_-_Macedonia.jpg"><img src="images/112_wc29840844.jpg" alt="112 · Adam Jones, Ph.D. · CC BY-SA 3.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Byun_Ha-yul_and_her_male_fan_holding_their_photo_at_the_glass_house_20251005.jpg"><img src="images/114_wc176138930.jpg" alt="114 · Solomon203 · CC BY-SA 4.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Tony_Chen_and_Beryl_Hu_introduced_themselves,_Yuniko_Chung_left_side_on_the_stage_20240127.jpg"><img src="images/120_wc144926647.jpg" alt="120 · 玄史生 · CC0" height="165"></a>
+<a href="https://commons.wikimedia.org/wiki/File:Beryl_and_academic_dress_at_Dead_Island_2_event_20230422a.jpg"><img src="images/133_wc135076668.jpg" alt="133 · Solomon203 · CC BY-SA 4.0" height="165"></a>
+<a href="https://commons.wikimedia.org/wiki/File:Tao_Chen,_APlus,_Twitch_signature_board,_Twitch_Fanny_Pack,_Twitch_notebooks_and_Logitech_G435_20230625.jpg"><img src="images/140_wc133570647.jpg" alt="140 · Solomon203 · CC BY-SA 4.0" height="165"></a>
 
-## 遮挡 · 15
+## 遮挡 · 19
 
 <a href="https://commons.wikimedia.org/wiki/File:Yuniko_Chung_and_her_signature_at_her_booth_20230115.jpg"><img src="images/007_wc164555173.jpg" alt="007 · Solomon203 · CC BY-SA 4.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Chao_Tutu_standing_and_holding_wireless_microphone,_front_view_20221001c.jpg"><img src="images/010_wc123884127.jpg" alt="010 · Solomon203 · CC BY-SA 4.0" height="165"></a>
@@ -86,6 +88,10 @@
 <a href="https://commons.wikimedia.org/wiki/File:Woman_drinks_from_a_glass_while_working_on_a_laptop.jpg"><img src="images/101_wc193756480.jpg" alt="101 · Shixart1985 · CC BY 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Chang_Tao-tzu_holding_microphone_and_talking_at_Sony_Taiwan_booth,_front_view_20251017b.jpg"><img src="images/104_wc176891909.jpg" alt="104 · Solomon203 · CC BY-SA 4.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Confused_woman_sitting_in_an_armchair_with_a_laptop_on_her_lap.jpg"><img src="images/123_wc189825787.jpg" alt="123 · Shixart1985 · CC BY 2.0" height="165"></a>
+<a href="https://commons.wikimedia.org/wiki/File:Tired_middle-aged_man_seated_on_a_sofa_removes_his_glasses_while_using_a_laptop_indoors.jpg"><img src="images/134_wc203835780.jpg" alt="134 · Shixart1985 · CC BY 2.0" height="165"></a>
+<a href="https://commons.wikimedia.org/wiki/File:Dessert_vendor_Liouhe_Night_Market_Kaohsiung_May_2026.jpg"><img src="images/135_wc192476247.jpg" alt="135 · Heidi Meudt · CC BY 4.0" height="165"></a>
+<a href="https://commons.wikimedia.org/wiki/File:Anna_Lee_talking_on_the_stage_20261220_160213.jpg"><img src="images/138_wc205185170.jpg" alt="138 · Solomon203 · CC BY-SA 4.0" height="165"></a>
+<a href="https://commons.wikimedia.org/wiki/File:Kofan_crouching_and_talking_bad_puns_on_the_stage_20230716.jpg"><img src="images/139_wc134683514.jpg" alt="139 · Solomon203 · CC BY-SA 4.0" height="165"></a>
 
 ## 夜景弱光 · 19
 
@@ -109,15 +115,16 @@
 <a href="https://commons.wikimedia.org/wiki/File:Man_using_smartphone_in_modern_kitchen_while_smiling_and_enjoying_the_moment.jpg"><img src="images/117_wc199468910.jpg" alt="117 · Shixart1985 · CC BY 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Low_key_portrait_-_Creative_Commons_by_gnuckx_(5387642302).jpg"><img src="images/122_wc24526446.jpg" alt="122 · gnuckx · CC BY 2.0" height="165"></a>
 
-## 精细边缘 · 5
+## 精细边缘 · 6
 
 <a href="https://commons.wikimedia.org/wiki/File:Woman_holding_a_strand_of_her_hair_and_looking_in_the_mirror.jpg"><img src="images/032_wc186271898.jpg" alt="032 · Shixart1985 · CC BY 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Promotional_model_wearing_Adidas_sports_bra,_Taipei_Game_Show_20080124.jpg"><img src="images/054_wc4387425.jpg" alt="054 · Chung Keng Ryu or LU Chung Keng · CC BY-SA 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Woman_in_Market_-_Lang_Son_-_Vietnam_-_01_(48141822492).jpg"><img src="images/087_wc80522793.jpg" alt="087 · Adam Jones from Kelowna, BC, Canada · CC BY-SA 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Neneko_taking_smartphone_selfies_with_Samsung_Galaxy_A54_5G_at_Virtual_Remix_Japan_booth_20240204b.jpg"><img src="images/091_wc144995407.jpg" alt="091 · Solomon203 · CC BY-SA 4.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Woman_with_blue_eyes_sitting_on_her_makeup_table_and_smiling.jpg"><img src="images/103_wc186271934.jpg" alt="103 · Shixart1985 · CC BY 2.0" height="165"></a>
+<a href="https://commons.wikimedia.org/wiki/File:Elitegroup_promotional_model_at_Computex_20100605a.jpg"><img src="images/137_wc58874924.jpg" alt="137 · 欣盈 · CC BY-SA 2.0" height="165"></a>
 
-## 相似前背景 · 11
+## 相似前背景 · 12
 
 <a href="https://commons.wikimedia.org/wiki/File:A_woman_with_curly_hair_stands_in_an_old_corridor,_softly_touching_her_face_as_she_gazes_pensively.jpg"><img src="images/034_wc199522455.jpg" alt="034 · Shixart1985 · CC BY 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Woman_with_curly_blonde_hair_and_stylish_suit_coat_talking_on_the_phone_and_rising_her_hand.jpg"><img src="images/043_wc191484241.jpg" alt="043 · Shixart1985 · CC BY 2.0" height="165"></a>
@@ -130,8 +137,9 @@
 <a href="https://commons.wikimedia.org/wiki/File:Yuniko_Chung_sitting_on_the_stage_20240128b.jpg"><img src="images/105_wc144680356.jpg" alt="105 · Solomon203 · CC BY-SA 4.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Middle-aged_woman_taking_medication_while_sitting_on_a_couch_in_a_living_room.jpg"><img src="images/125_wc201267191.jpg" alt="125 · Shixart1985 · CC BY 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Ozone_Gaming_promotional_model_at_Computex_20100605b.jpg"><img src="images/126_wc58875410.jpg" alt="126 · 欣盈 · CC BY-SA 2.0" height="165"></a>
+<a href="https://commons.wikimedia.org/wiki/File:Woman_shopping_for_appliances_in_a_store_with_washing_machines_and_dryers_on_display.jpg"><img src="images/132_wc198256640.jpg" alt="132 · Shixart1985 · CC BY 2.0" height="165"></a>
 
-## 复杂光照 · 8
+## 复杂光照 · 9
 
 <a href="https://commons.wikimedia.org/wiki/File:Woman_sitting_at_the_table_and_looking_at_the_mirror.jpg"><img src="images/037_wc191162052.jpg" alt="037 · Shixart1985 · CC BY 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Young_man_typing_on_laptop_in_cafe_while_celebrating_a_special_occasion_with_a_festive_atmosphere.jpg"><img src="images/053_wc186372462.jpg" alt="053 · Shixart1985 · CC BY 2.0" height="165"></a>
@@ -141,8 +149,9 @@
 <a href="https://commons.wikimedia.org/wiki/File:ASRock_promotional_model_at_Computex_20130607a.jpg"><img src="images/098_wc59143304.jpg" alt="098 · Quintin Lin · CC BY-SA 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Studio_portrait_of_Beninese_musician_Carel_Toni,_dark_background,_hands_behind_his_neck_02.jpg"><img src="images/099_wc204781748.jpg" alt="099 · Zakpota · CC BY-SA 4.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:WikidataCon_2019_selfie_by_ArmAg_(2).jpg"><img src="images/127_wc83724366.jpg" alt="127 · Armineaghayan · CC BY-SA 4.0" height="165"></a>
+<a href="https://commons.wikimedia.org/wiki/File:Woman_sitting_in_an_armchair_and_typing_on_her_laptop.jpg"><img src="images/131_wc191483723.jpg" alt="131 · Shixart1985 · CC BY 2.0" height="165"></a>
 
-## 特殊姿态 · 9
+## 特殊姿态 · 10
 
 <a href="https://commons.wikimedia.org/wiki/File:Woman_using_smartphone_while_practicing_yoga_in_home_living_room.jpg"><img src="images/041_wc186098196.jpg" alt="041 · Shixart1985 · CC BY 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Beryl_holding_So-net_official_microphone_on_the_stage,_right_side_20220731b.jpg"><img src="images/050_wc121285928.jpg" alt="050 · Solomon203 · CC BY-SA 4.0" height="165"></a>
@@ -153,6 +162,7 @@
 <a href="https://commons.wikimedia.org/wiki/File:A_young_woman_with_a_straw_hat_sits_on_the_steps_of_a_camper,_joyfully_holding_a_camera.jpg"><img src="images/080_wc190809009.jpg" alt="080 · Shixart1985 · CC BY 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Woman_sits_at_a_desk_with_a_laptop_and_writes_notes.jpg"><img src="images/092_wc194137065.jpg" alt="092 · Shixart1985 · CC BY 2.0" height="165"></a>
 <a href="https://commons.wikimedia.org/wiki/File:Tired_man_sitting_on_a_sofa_and_holding_his_neck_beside_a_laptop.jpg"><img src="images/129_wc203835782.jpg" alt="129 · Shixart1985 · CC BY 2.0" height="165"></a>
+<a href="https://commons.wikimedia.org/wiki/File:Studio_portrait_of_Beninese_musician_Carel_Toni,_dark_background,_hands_behind_his_neck_01.jpg"><img src="images/136_wc204781738.jpg" alt="136 · Zakpota · CC BY-SA 4.0" height="165"></a>
 
 ## 动态 · 6
 
