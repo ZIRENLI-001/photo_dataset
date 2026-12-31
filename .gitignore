@@ -1,0 +1,11 @@
+# Only tracked software and aggregate reports belong here.
+*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/portrait/
+!/portrait/*.py
+!/tests/
+!/tests/*.py
+!/reports/
+!/reports/summary.json
